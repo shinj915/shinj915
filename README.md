@@ -2,7 +2,17 @@
 
 I'm a Transcender at 42 Gyeongsan (common core completed), interested in systems programming, web development, and computer science education. I enjoy understanding how things work and improving existing software.
 
-[Email](mailto:ththdk017@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/shin-jisu/) · [Email](mailto:ththdk017@gmail.com)
+
+## Projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [42gs-cluster](https://github.com/hijisu/42gs-cluster) | Web service for 42 Gyeongsan students and staff: consultations, room bookings, library requests and course reviews. Team of two; I worked on planning and the frontend, plus some backend features. | React, TypeScript, Django, PostgreSQL |
+| [Acid Rain](https://github.com/222transcendence/transcendence_deploy) | Real-time multiplayer typing battle game, built as our ft_transcendence project. Team of five; I worked on the friends and chat backend, the database schema, and parts of the lobby, game and frontend. | TypeScript, WebSocket |
+| [minishell](https://github.com/shinj915/minishell2) | A small bash-like shell with pipes, redirections, heredocs, environment variables and built-in commands. Team project. | C |
+| [cub3D](https://github.com/shinj915/cub3d) | A Wolfenstein 3D-style raycasting engine with textured walls, collision detection and a map parser. | C, MiniLibX |
+| [In-Sight-Explorer](https://github.com/shinj915/In-Sight-Explorer) | University project that inspects bracket images for missing holes and stains. | C++, OpenCV |
 
 ## Open-source contributions
 
@@ -16,15 +26,6 @@ Both contributions shipped in [v5.2.8](https://github.com/qianyiai/KuroCat/relea
 ### [cat-cursor](https://github.com/brocketdesign/cat-cursor) — animated cat pointer (Swift)
 
 - [#58 — Korean localization](https://github.com/brocketdesign/cat-cursor/pull/58): full Korean translation with separate macOS and Windows wording. *(Open PR)*
-
-## Projects
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [42gs-cluster](https://github.com/hijisu/42gs-cluster) | Web service for 42 Gyeongsan students and staff: consultations, room bookings, library requests and course reviews. Team of two; I worked on planning and the frontend, plus some backend features. | React, TypeScript, Django, PostgreSQL |
-| [minishell](https://github.com/shinj915/minishell2) | A small bash-like shell with pipes, redirections, heredocs, environment variables and built-in commands. Team project. | C |
-| [cub3D](https://github.com/shinj915/cub3d) | A Wolfenstein 3D-style raycasting engine with textured walls, collision detection and a map parser. | C, MiniLibX |
-| [In-Sight-Explorer](https://github.com/shinj915/In-Sight-Explorer) | University project that inspects bracket images for missing holes and stains. | C++, OpenCV |
 
 ## Awards
 
