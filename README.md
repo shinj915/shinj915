@@ -1,58 +1,45 @@
-<!--
-**shinj915/shinj915** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Hi, I'm Jisu](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Hi,%20I'm%20Jisu&fontSize=42)
 
-Here are some ideas to get you started:
+I'm a Transcender at 42 Gyeongsan (common core completed), interested in systems programming, web development, and computer science education. I enjoy understanding how things work and improving existing software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Email](mailto:ththdk017@gmail.com)
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=250&section=header&text=Hi%20there%20안녕하세요%20👋&fontSize=40&fontAlignY=36)
+## Open-source contributions
 
-## 👨‍💻 About me
-  - 🌱 I’m currently learning Computer Engineering
-<br/>
+### [KuroCat](https://github.com/qianyiai/KuroCat) — desktop typing cat (TypeScript, Tauri)
 
-## 📚 Techs, Languages and Tools that I've used at least once
-<p>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML-239120?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"/>
-</p>
-<br>
+Both contributions shipped in [v5.2.8](https://github.com/qianyiai/KuroCat/releases/tag/v5.2.8) and are credited in the release notes.
 
-## 42 Born2code
-[![jishin's 42 stats](https://badge.mediaplus.ma/darkblue/jishin?1337Badge=off&UM6P=off)](https://github.com/oakoudad/badge42)
+- [#353 — Korean localization](https://github.com/qianyiai/KuroCat/pull/353): filled in missing Korean text across the desktop and Android apps, fixed a bug that switched the co-op fishing window to Chinese in every language, and added a test that catches missing translations.
+- [#354 — Imported 3D skins](https://github.com/qianyiai/KuroCat/pull/354): made imported GLB skins react to moods with their face, ears and tail, and land their paws and tail on the keys being pressed.
 
+### [cat-cursor](https://github.com/brocketdesign/cat-cursor) — animated cat pointer (Swift)
 
-## My Blog
- <a href="https://velog.io/@shinj915/posts"><img src="https://img.shields.io/badge/Tech%20Blog-11B48A?style=flat-square&logo=Vimeo&logoColor=white&link=https://velog.io/@shinj915/posts"/></a>
+- [#58 — Korean localization](https://github.com/brocketdesign/cat-cursor/pull/58): full Korean translation with separate macOS and Windows wording. *(Open PR)*
 
+## Projects
 
-## 💻 Baekjoon Online Judge 
-[![Solved.ac 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=xhxhdk017)](https://solved.ac/xhxhdk017)
-![mazandi profile](http://mazandi.herokuapp.com/api?handle=xhxhdk017&theme=warm)
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [42gs-cluster](https://github.com/hijisu/42gs-cluster) | Web service for 42 Gyeongsan students and staff: consultations, room bookings, library requests and course reviews. Team of two; I worked on planning and the frontend, plus some backend features. | React, TypeScript, Django, PostgreSQL |
+| [minishell](https://github.com/shinj915/minishell2) | A small bash-like shell with pipes, redirections, heredocs, environment variables and built-in commands. Team project. | C |
+| [cub3D](https://github.com/shinj915/cub3d) | A Wolfenstein 3D-style raycasting engine with textured walls, collision detection and a map parser. | C, MiniLibX |
+| [In-Sight-Explorer](https://github.com/shinj915/In-Sight-Explorer) | University project that inspects bracket images for missing holes and stains. | C++, OpenCV |
 
+## Awards
 
-## 📈 Github Stats
-![jishin's github stats](https://github-readme-stats.vercel.app/api?username=shinj915)
-![jishin's github stats](https://github-readme-stats.vercel.app/api/top-langs/?username=shinj915&show_icons=true&layout=compact)
+- **Silver Prize (은상)**, 42.Zip hackathon, 42 Gyeongsan, 2026: 42gs-cluster (team hijisu)
+- **Encouragement Award (장려상)**, 42 Gyeongsan Idea Competition, 2026: FieldShift, an idea proposal (no code) for making AI vision inspection more reliable by combining digital-twin and physical testing
 
+## Tech
 
-## 📫 How to reach me
-<a href="mailto:ththdk017@gmail.com"><img src="https://img.shields.io/badge/Gmail-d14836?style=flat&logo=Gmail&logoColor=white&link=ththdk017@gmail.com"/></a>
+![C, C++, Python, TypeScript, React, Django, PostgreSQL, Docker, OpenCV](https://skillicons.dev/icons?i=c,cpp,python,ts,react,django,postgres,docker,opencv)
 
+## GitHub activity
 
+![GitHub activity summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shinj915&theme=default)
 
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=150&section=footer)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shinj915/shinj915/output/github-snake-dark.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/shinj915/shinj915/output/github-snake.svg" />
+</picture>
