@@ -30,7 +30,7 @@ Typing battles for 2–4 players, where the server decides every word spawn and 
 | --- | --- | --- |
 | [minishell](https://github.com/shinj915/minishell2) | A small bash-like shell with pipes, redirections, heredocs, environment variables, signal handling and seven built-in commands. Team project. | C |
 | [cub3D](https://github.com/shinj915/cub3d) | A raycasting engine that turns a 2D map into a first-person 3D view, with a `.cub` map parser, wall textures and collision detection. | C, MiniLibX |
-| MOSK | Graduation project (2020–2021): a mobile ordering and payment app meant to replace in-store kiosks. I worked on the frontend of the in-store app. | React Native, Express |
+| MOSK | Graduation project (2020–2021): UI design for a mobile ordering and payment app meant to replace in-store kiosks. I worked on the in-store app. Design only, not implemented. | UI design |
 | [In-Sight-Explorer](https://github.com/shinj915/In-Sight-Explorer) | Solo university project that recreates two Cognex In-Sight inspection functions, histogram and blob, to find defective brackets. | C++, OpenCV |
 
 ## Open-source contributions
