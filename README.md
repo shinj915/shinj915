@@ -6,13 +6,32 @@ I'm a Transcender at 42 Gyeongsan (common core completed), interested in systems
 
 ## Projects
 
+### [42gs-cluster](https://github.com/hijisu/42gs-cluster) — campus service for 42 Gyeongsan
+
+Web service where students book consultations and rooms, search the library and review courses, and staff handle those requests in one place. 🏆 Silver Prize, 42.Zip hackathon.
+
+- **Role:** planning and frontend in a team of two, plus some backend features
+- Built the student and staff screens as a mobile-friendly PWA with in-app and web push notifications
+- **Stack:** React, TypeScript, Django, PostgreSQL, Docker
+
+### [Acid Rain](https://github.com/222transcendence/transcendence_deploy) — real-time typing battle game (ft_transcendence)
+
+Typing battles for 2–4 players, where the server decides every word spawn and result. [Play the demo](https://acidrain.hijae.dev)
+
+- **Role:** social features backend (friends, chat) and database schema in a team of five
+- Built friend requests and live online status, keeping lasting data in PostgreSQL and short-lived status in Redis
+- Built the Socket.IO chat gateway with multi-tab support, sending normal, system and invite messages to the right users
+- Designed a nine-entity TypeORM schema, keeping high-volume typing logs free of foreign keys so they can also record AI players
+- **Stack:** NestJS, React, TypeScript, PostgreSQL, Redis, Socket.IO, Docker
+
+### More projects
+
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [42gs-cluster](https://github.com/hijisu/42gs-cluster) | Web service for 42 Gyeongsan students and staff: consultations, room bookings, library requests and course reviews. Team of two; I worked on planning and the frontend, plus some backend features. | React, TypeScript, Django, PostgreSQL |
-| [Acid Rain](https://github.com/222transcendence/transcendence_deploy) | Real-time multiplayer typing battle game, built as our ft_transcendence project. Team of five; I worked on the friends and chat backend, the database schema, and parts of the lobby, game and frontend. | TypeScript, WebSocket |
-| [minishell](https://github.com/shinj915/minishell2) | A small bash-like shell with pipes, redirections, heredocs, environment variables and built-in commands. Team project. | C |
-| [cub3D](https://github.com/shinj915/cub3d) | A Wolfenstein 3D-style raycasting engine with textured walls, collision detection and a map parser. | C, MiniLibX |
-| [In-Sight-Explorer](https://github.com/shinj915/In-Sight-Explorer) | University project that inspects bracket images for missing holes and stains. | C++, OpenCV |
+| [minishell](https://github.com/shinj915/minishell2) | A small bash-like shell with pipes, redirections, heredocs, environment variables, signal handling and seven built-in commands. Team project. | C |
+| [cub3D](https://github.com/shinj915/cub3d) | A raycasting engine that turns a 2D map into a first-person 3D view, with a `.cub` map parser, wall textures and collision detection. | C, MiniLibX |
+| MOSK | Graduation project (2020–2021): a mobile ordering and payment app meant to replace in-store kiosks. I worked on the frontend of the in-store app. | React Native, Express |
+| [In-Sight-Explorer](https://github.com/shinj915/In-Sight-Explorer) | Solo university project that recreates two Cognex In-Sight inspection functions, histogram and blob, to find defective brackets. | C++, OpenCV |
 
 ## Open-source contributions
 
@@ -34,7 +53,7 @@ Both contributions shipped in [v5.2.8](https://github.com/qianyiai/KuroCat/relea
 
 ## Tech
 
-![C, C++, Python, TypeScript, React, Django, PostgreSQL, Docker, OpenCV](https://skillicons.dev/icons?i=c,cpp,python,ts,react,django,postgres,docker,opencv)
+![C, C++, Python, TypeScript, React, NestJS, Django, PostgreSQL, Redis, Docker, OpenCV](https://skillicons.dev/icons?i=c,cpp,python,ts,react,nestjs,django,postgres,redis,docker,opencv)
 
 ## GitHub activity
 
